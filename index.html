@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+	<meta charset="utf-8">
+	<title> 당신이 살아온 나날</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=East+Sea+Dokdo&family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+	<style>
+
+		html{
+	  font-family: "East Sea Dokdo", sans-serif;
+	  font-weight: 400;
+	  font-style: normal;}
+
+		body{display: flex;
+  		justify-content: center; 
+  		align-items: center;
+  		margin: 0;
+  		font-size: 30px;
+  		color: white;
+  		min-height: 100vh;
+  		background: url(https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2Q3NWQ2aDVhaDdwOXBvODA5Y2pjeTE0cjV1YXVibWxzdWc5Z215OCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FlodpfQUBSp20/giphy.gif);
+  		background-attachment: fixed;
+  		background-size: cover;}
+
+  		section{border: 1px solid whitesmoke;
+  			padding: 20px;
+  			background: black;
+  			word-break: break-all;}
+
+  		span{color: #FFE16F;}
+
+		.wrap{width: 650px; margin: auto;}
+
+	</style>
+
+</head>
+
+<body>
+
+ <section>
+ 	<div class="wrap">
+
+
+		<script>
+
+		function LifeEssay(age){
+
+		let text="";
+		text+= "당신의 나이는<span> " + age + "</span>세입니다.<br>";
+
+		let day=0;
+		for(let i=0; i<age; i++){for (let j=0; j<365; j++){day++;}}
+		text+= "지금까지 약<span> " + day + "</span>일을 살아왔습니다. <span>"
+
+		let hour=0;
+		for(let i=0; i<age; i++){for (let j=0; j<365; j++){for (let k=0; k<24; k++){hour++;}}}
+		text+= hour + "</span>시간만큼 숨쉬었고,<span> "
+
+		let minute=0;
+		for(let i=0; i<age; i++){for (let j=0; j<365; j++){for (let k=0; k<24; k++){for (let f=0; f<60; f++){minute++;}}}}
+		text+= minute + "</span>분만큼 움직였으며, <span>"
+
+		let second=0;
+		for(let i=0; i<age; i++){for (let j=0; j<365; j++){for (let k=0; k<24; k++){for (let f=0; f<60; f++){for (let k=0; k<60; k++){second++;}}}}}
+		text+= second + "</span>초만큼 생각했습니다. "
+
+
+		text+= "그동안 당신의 심장은 약<span> " + minute*72 + "</span>번 뛰었습니다.<br><br>"
+		text+= "당신은 약<span> " + day*20000 + "</span>번의 숨을 쉬었고,<span> " + day + "</span>kg의 이산화탄소를 세상에 배출했습니다. "
+
+		text+= "당신은 여태껏 약<span> "+ day* 7000 +"</span>걸음을 걸었습니다."+" 당신이 걷지 않을 때,<span> " + day* 8+"</span>시간은 잠을 자며 보냈습니다." 
+
+
+
+		let stars="";
+		for (let i=1; i<=age; i++) {stars+="✨";}
+
+		document.querySelector(".wrap").innerHTML = text + "<br><br>" + "수고했다는 의미로 여기 당신의 나이만큼 <span>별</span>을 드립니다: <br>" + stars;
+		}
+
+
+		a = prompt("당신의 나이를 입력해주세요");
+
+		LifeEssay(a);
+
+
+		</script>
+
+
+</div>
+</section>
+
+</body>
+
+</html>
